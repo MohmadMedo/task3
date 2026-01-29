@@ -1,0 +1,359 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://th.bing.com/th/id/OIP.KYgq0s82qN3v4S404_rU-wHaEi?w=284&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3'); 
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;          
+    padding: 15px 10%;              
+    background: transparent;        
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;            
+}
+
+.logo img {
+    height: 50px;                  
+    width: auto;  
+    display: block;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;                       
+    padding: 0;
+    align-items: center;
+}
+
+.navbar ul li {
+    margin-left: 30px;        
+    cursor: pointer;
+    color: white;                    
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li:hover {
+    color: #d4a373;                
+}
+
+.hero-content {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin: 10px 0;
+}
+
+.buttons button {
+    padding: 10px 25px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+.btn-more { background-color: #d4a373; color: white; }
+.btn-contact { background-color: transparent; border: 2px solid white !important; color: white; }
+.about-section {
+    padding: 80px 10%;
+    background-color: #fdfdfd;  
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 50px; 
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif; 
+}
+
+.about-text .description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.features {
+    list-style: none;
+}
+
+.features li {
+    margin-bottom: 15px;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.features li i {
+    margin-right: 15px;
+    color: #8b5e34;
+    font-size: 1.2rem;
+}
+.location-section {
+    padding: 80px 10%;
+    background-color: #f4f4f4;  
+}
+
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.location-text {
+    flex: 1;
+}
+
+.location-text h3 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+.location-text .description {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.location-image {
+    flex: 1;
+}
+
+.location-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+.our-baking {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #fff;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #777;
+    margin-bottom: 50px;
+}
+
+.baking-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;  
+}
+
+.baking-card {
+    flex: 1;
+    text-align: center;
+}
+
+.baking-card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover; 
+    margin-bottom: 20px;
+}
+
+.baking-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.baking-card p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.6;
+}
+.contact-section {
+    padding: 80px 10%;
+    background-color: #f9f9f9;
+}
+
+.contact-container {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.sub-text {
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.details-title {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.contact-list {
+    list-style: none;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+
+.icon-circle {
+    width: 40px;
+    height: 40px;
+    background-color: #b58b5f; 
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    font-size: 0.9rem;
+}
+
+.contact-map {
+    flex: 1;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.main-footer {
+    background-color: #333; 
+    color: #bbb;
+    padding: 60px 10% 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #444; 
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-col h4 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col i {
+    margin-right: 10px;
+    font-size: 0.8rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 40px;
+    display: flex; 
+    flex-direction: column;  
+    align-items: center;
+}
+
+.footer-logo {
+    font: size 24px;
+    width: 30px;
+    height: auto;
+    border-radius: 50%;
+    color: white;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.footer-logo img {
+    width: 800%; 
+}
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-flex;
+    width: 35px;
+    height: 35px;
+    background: #444;
+    color: white;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    margin: 0 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    background: #b58b5f;}
